@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DROO
 
 *Deep Reinforcement Learning for Online Computation Offloading in Wireless Powered Mobile-Edge Computing Networks*
@@ -78,3 +79,6 @@ doi={10.1109/TMC.2019.2928811}
     if you are using Tensorflow 2 or PyTorch. 
 
 ### DROO is illustrated here for single-slot optimization. If you tend to apply DROO for multiple-slot continuous control problems, please refer to our [LyDROO](https://github.com/revenol/LyDROO) project.
+=======
+# Task-Offloading-Project
+>>>>>>> 4657c2544fed4d7d3428cc25514f713838cb8ea8
